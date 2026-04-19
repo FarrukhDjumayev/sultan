@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>EcoTrack AI | Pitch Day</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial; background: #0f2027; color: white; padding: 20px; }
+        .container { max-width: 900px; margin: auto; }
+        .card { background: rgba(255,255,255,0.1); border-radius: 20px; padding: 20px; margin-bottom: 20px; }
+        h1 { text-align: center; margin-bottom: 20px; }
+        h2 { color: #4caf50; margin-bottom: 10px; }
+        .btn { background: #4caf50; padding: 10px 20px; border-radius: 30px; color: white; text-decoration: none; display: inline-block; margin-top: 10px; }
+        .team { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+        .member { background: rgba(0,0,0,0.3); border-radius: 10px; padding: 10px; flex: 1; text-align: center; }
+        .roadmap { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+        .step { background: rgba(0,0,0,0.3); border-radius: 10px; padding: 15px; flex: 1; text-align: center; }
+        .step .num { font-size: 24px; font-weight: bold; color: #4caf50; }
+        .video-box { background: black; padding: 40px; text-align: center; border-radius: 10px; margin: 10px 0; cursor: pointer; }
+        .chat { background: rgba(0,0,0,0.3); border-radius: 10px; padding: 10px; margin-top: 10px; }
+        .msg { background: #2c5364; padding: 8px; border-radius: 8px; margin: 8px 0; }
+        .msg.user { background: #4caf50; text-align: right; }
+        code { background: black; padding: 10px; display: block; border-radius: 8px; font-family: monospace; }
+        footer { text-align: center; margin-top: 20px; opacity: 0.7; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌿 EcoTrack AI</h1>
+
+        <div class="card">
+            <h2>📌 Проблема → Решение</h2>
+            <p><strong>Проблема:</strong> Малый бизнес тратит часы на бумажные отчёты по отходам.</p>
+            <p><strong>Решение:</strong> EcoTrack AI — автоматический учёт + AI-отчёты за 1 минуту.</p>
+        </div>
+
+        <div class="card">
+            <h2>👥 Команда</h2>
+            <div class="team">
+                <div class="member"><strong>Анна К.</strong><br>CEO</div>
+                <div class="member"><strong>Тимур Р.</strong><br>AI Engineer</div>
+                <div class="member"><strong>Дамир Х.</strong><br>Full-stack</div>
+                <div class="member"><strong>Карина М.</strong><br>UI/UX</div>
+            </div>
+            <p><strong>Технологии:</strong> React · Python · OpenAI · PostgreSQL</p>
+        </div>
+
+        <div class="card">
+            <h2>💪 Почему мы?</h2>
+            <p>✅ 3 успешных проекта<br>✅ 50+ интервью с бизнесом<br>✅ Прототип готов</p>
+        </div>
+
+        <div class="card">
+            <h2>🗺️ Дорожная карта</h2>
+            <div class="roadmap">
+                <div class="step"><div class="num">01</div>Idea<br><small>Апр</small></div>
+                <div class="step"><div class="num">02</div>Prototype<br><small>Май</small></div>
+                <div class="step"><div class="num">03</div>MVP<br><small>Июл</small></div>
+                <div class="step"><div class="num">04</div>Launch<br><small>Сен</small></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>⚙️ План реализации</h2>
+            <p><strong>Этапы:</strong> Исследование → Дизайн → Backend+AI → Frontend → Запуск</p>
+            <p><strong>AI инструменты:</strong> GPT-4, Whisper, LangChain</p>
+        </div>
+
+        <div class="card" id="demo">
+            <h2>🎬 /demo</h2>
+            <div class="video-box" onclick="this.style.display='none'; document.getElementById('video').style.display='block'">
+                ▶️ Нажмите для просмотра демо (1 мин)
+            </div>
+            <div id="video" style="display:none">
+                <iframe width="100%" height="250" src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p><strong>Описание:</strong> Как загрузить чек и получить AI-отчёт за 1 минуту.</p>
+            <p><strong>Прототип:</strong> <a href="#" class="btn">ecotrack-ai.vercel.app</a></p>
+        </div>
+
+        <div class="card">
+            <h2>🤖 AI-чатбот</h2>
+            <div class="chat">
+                <div class="msg user">👤 Как начать?</div>
+                <div class="msg">🤖 Зарегистрируйтесь и загрузите первый чек</div>
+                <div class="msg user">👤 Сколько стоит?</div>
+                <div class="msg">🤖 Бесплатно 30 дней, затем /мес</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🔌 API Access</h2>
+            <code>GET /api/report?company=123<br>→ { "waste": "320 кг", "co2": "0.9 т" }</code>
+            <p>📩 API ключ: ecotrack_2026</p>
+        </div>
+
+        <footer>
+            📅 Pitch Day — 19 апреля 2026
+        </footer>
+    </div>
+</body>
+</html>
